@@ -30,7 +30,7 @@ GRoggle.Use(new FileRoggle(
 	acceptedLogLevels: RoggleLogLevel.Debug | RoggleLogLevel.Info)); // Limit level of logs
 ```
 
-### Advanced uses
+### Advanced
 
 You can initialize more than one FileRoggle inside GRoggle. That means who can split debug and error logs between two or more files.
 
