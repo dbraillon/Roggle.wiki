@@ -28,3 +28,16 @@ using (var droggle = new DRoggle((conf) =>
 {
 }
 ```
+
+Then Write inside !
+
+```csharp
+using (var droggle = new DRoggle(new EventLogRoggle()))
+{
+    droggle.Write("Outch something goes wrong"); // Not yet write to EventLog
+    droggle.Write("Outch something else goes wrong"); // Still not flushed
+    droggle.Flush(); // Flushed
+
+    droggle.Write("Hey something finally goes right", level: RoggleLogLevel.Info); // Wow, when this will be flushed ?
+} // Here, when DRoggle get disposed
+```
