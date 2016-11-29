@@ -1,7 +1,9 @@
 - [Home](Home)
-- Managers
-    - GRoggle
-    - DRoggle
-- Roggles
-    - ConsoleRoggle
-    - FileRoggle
+- [Managers](Managers)
+    - [DRoggle](DRoggle)
+    - [GRoggle](GRoggle)
+- [Roggles]
+    - [ConsoleRoggle](ConsoleRoggle)
+    - [EmailRoggle](EmailRoggle)
+    - [EventLogRoggle](EventLogRoggle)
+    - [FileRoggle](FileRoggle)
