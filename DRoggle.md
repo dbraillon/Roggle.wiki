@@ -20,8 +20,7 @@ using (var droggle = new DRoggle(conf))
 }
 
 // Instantiate and configure in line
-using (var droggle = new DRoggle(
-    (conf) =>
+using (var droggle = new DRoggle((conf) =>
     {
         conf.Use<EventLogRoggle>();
     }
