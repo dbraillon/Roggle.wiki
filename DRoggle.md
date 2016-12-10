@@ -7,7 +7,7 @@ You must configure DRoggle each time you are using a new one. You can do that in
 
 ```csharp
 // Instantiate with a Roggle
-using (var droggle = new DRoggle(new EventLogRoggle())
+using (var droggle = new DRoggle(new EventLogRoggle()))
 {
 } 
 
