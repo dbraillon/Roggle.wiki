@@ -29,7 +29,7 @@ using (var droggle = new DRoggle((conf) =>
 }
 ```
 
-Then Write inside !
+Then write inside !
 
 ```csharp
 using (var droggle = new DRoggle(new EventLogRoggle()))
